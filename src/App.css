@@ -1,0 +1,338 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #e6f2ff;
+  color: #2c3e50;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: #1a3b6d;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-brand a {
+  color: #6ec1e4;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links a,
+.nav-links button {
+  color: #d0e4f7;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  color: #6ec1e4;
+}
+
+.btn-logout {
+  color: #ff6b6b !important;
+  font-weight: 500;
+}
+
+.nav-user {
+  font-size: 0.95rem;
+  color: #a0d8f1;
+}
+
+.main-content {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.auth-page {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e6f2ff;
+}
+
+.auth-container {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid #dce6f3;
+  text-align: center;
+}
+
+.auth-container h2 {
+  margin-bottom: 1.8rem;
+  color: #1a3b6d;
+  font-size: 1.5rem;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 0.9rem;
+  margin: 0.6rem 0;
+  border: 1px solid #dce6f3;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.auth-container input:focus {
+  outline: none;
+  border-color: #1a3b6d;
+  box-shadow: 0 0 0 3px rgba(26, 59, 109, 0.1);
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 1.2rem;
+  background: #1a3b6d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.auth-container button:hover {
+  background: #132f59;
+}
+
+.link-register {
+  color: #1a3b6d;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.link-register:hover {
+  color: #0d2a4d;
+}
+
+.error {
+  background: #ffeaea;
+  color: #e74c3c;
+  padding: 0.7rem;
+  border-radius: 8px;
+  margin: 0.8rem 0;
+  font-size: 0.95rem;
+  border: 1px solid #fadbd8;
+}
+
+.incident-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.2rem;
+  border: 1px solid #e0e8f3;
+  transition: transform 0.3s ease;
+}
+
+.incident-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.incident-card h3 {
+  margin-bottom: 0.8rem;
+  color: #1a3b6d;
+  font-size: 1.2rem;
+}
+
+.card-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.8rem;
+}
+
+.btn-view,
+.btn-delete {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-view {
+  background: #e3f2fd;
+  color: #1a73e8;
+  border: 1px solid #1a73e8;
+}
+
+.btn-view:hover {
+  background: #1a73e8;
+  color: white;
+}
+
+.btn-delete {
+  background: #ffebee;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.btn-delete:hover {
+  background: #e74c3c;
+  color: white;
+}
+
+.detail-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-start;
+}
+
+.btn-close {
+  padding: 0.6rem 1rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-close:hover {
+  background: #218838;
+}
+
+.btn-delete {
+  padding: 0.6rem 1rem;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-delete:hover {
+  background: #c82333;
+}
+
+.users-list h1 {
+  margin-bottom: 1.5rem;
+  color: #1a3b6d;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #1a73e8;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.users-table th,
+.users-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e8f3;
+}
+
+.users-table th {
+  background: #1a3b6d;
+  color: white;
+  font-weight: 600;
+}
+
+.role-badge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: white;
+}
+
+.role-badge.user {
+  background: #1a73e8;
+}
+
+.role-badge.worker {
+  background: #0d9488;
+}
+
+.role-badge.admin {
+  background: #e74c3c;
+}
+
+.role-select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.incident-card p strong,
+.detail-grid div strong {
+  color: #1a3b6d;
+}
+
+.profile-card .role {
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.profile-card .role.user {
+  background: #1a73e8;
+}
+
+.profile-card .role.worker {
+  background: #0d9488;
+}
+
+.profile-card .role.admin {
+  background: #e74c3c;
+}

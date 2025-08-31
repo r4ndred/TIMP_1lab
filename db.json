@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "worker",
+      "password": "worker",
+      "role": "worker"
+    },
+    {
+      "id": "3",
+      "username": "user",
+      "password": "user",
+      "role": "user"
+    },
+    {
+      "id": "4",
+      "username": "alice",
+      "password": "alice",
+      "role": "user"
+    },
+    {
+      "id": "5",
+      "username": "bob",
+      "password": "bob",
+      "role": "user"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "8798",
+      "title": "Фишинговая атака на сотрудников  ",
+      "type": "Фишинг",
+      "date": "2025-01-01",
+      "time": "01:01",
+      "description": "На корпоративные почты рассылались письма с поддельной ссылкой на вход в систему. Один из пользователей ввёл логин и пароль. Учётные данные могли быть скомпрометированы.",
+      "status": "Active",
+      "userId": "3",
+      "author": "user"
+    },
+    {
+      "id": "1bf0",
+      "title": "DDoS-атака на веб-портал  ",
+      "type": "DDoS",
+      "date": "2025-02-02",
+      "time": "02:02",
+      "description": "Сайт организации стал недоступен из-за высокой нагрузки. Трафик пришёл с множества IP-адресов. Включена защита от DDoS через CDN. Сервис восстановлен.",
+      "status": "Active",
+      "userId": "5",
+      "author": "bob"
+    },
+    {
+      "id": "c23b",
+      "title": "Утечка данных через незашифрованный email  ",
+      "type": "Утечка данных",
+      "date": "2025-03-03",
+      "time": "03:03",
+      "description": "    Сотрудник отправил файл с персональными данными клиентов без шифрования. Письмо отправлено по ошибке на внешний email. Отправлен запрос на отзыв письма.\n     \n\n ",
+      "status": "Active",
+      "userId": "4",
+      "author": "alice"
+    },
+    {
+      "id": "75d2",
+      "name": "Add your name in the body"
+    }
+  ]
+}
